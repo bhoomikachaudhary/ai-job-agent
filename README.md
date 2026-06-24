@@ -118,7 +118,7 @@ ai-job-agent/
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/ai-job-agent.git
+git clone https://github.com/bhoomikchaudhary/ai-job-agent.git
 
 cd ai-job-agent
 ```
