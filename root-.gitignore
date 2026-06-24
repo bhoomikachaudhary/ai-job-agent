@@ -1,0 +1,6 @@
+node_modules/
+.env
+linkedin-session/
+dist/
+*.log
+.DS_Store

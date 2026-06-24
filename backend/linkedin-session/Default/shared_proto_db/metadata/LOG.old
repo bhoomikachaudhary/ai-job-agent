@@ -1,0 +1,4 @@
+2026/06/24-20:14:27.388 768 Reusing MANIFEST E:\ai-job-agent\backend\linkedin-session\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/06/24-20:14:27.389 768 Recovering log #3
+2026/06/24-20:14:27.390 768 (ignoring error) E:\ai-job-agent\backend\linkedin-session\Default\shared_proto_db\metadata/000003.log: dropping 2276 bytes; Corruption: checksum mismatch
+2026/06/24-20:14:27.390 768 Reusing old log E:\ai-job-agent\backend\linkedin-session\Default\shared_proto_db\metadata/000003.log 
